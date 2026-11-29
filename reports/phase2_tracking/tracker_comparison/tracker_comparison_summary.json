@@ -1,0 +1,45 @@
+﻿{
+    "experiment":  "RaahiSense ByteTrack vs BoT-SORT full IDD Multimodal comparison",
+    "status":  "completed",
+    "input_experiment_root":  "External experiment directory (not included in repository)",
+    "total_splits":  9,
+    "selected_visualizations_per_split":  5,
+    "total_four_panel_visualizations":  45,
+    "overall_comparison":  [
+                               {
+                                   "tracker":  "ByteTrack",
+                                   "total_frames_processed":  13543,
+                                   "total_track_observations":  161411,
+                                   "sum_of_split_local_track_ids":  5307,
+                                   "total_wall_clock_seconds":  666.1824403000355,
+                                   "total_wall_clock_minutes":  11.103040671667259,
+                                   "overall_wall_clock_fps":  20.329265949880785,
+                                   "mean_track_lifespan_frames":  34.85961937064255,
+                                   "median_track_lifespan_frames":  16.0,
+                                   "mean_fragmentation_proxy_per_track":  0.964951950254381
+                               },
+                               {
+                                   "tracker":  "BoT-SORT",
+                                   "total_frames_processed":  13543,
+                                   "total_track_observations":  170024,
+                                   "sum_of_split_local_track_ids":  4969,
+                                   "total_wall_clock_seconds":  985.494519800006,
+                                   "total_wall_clock_minutes":  16.424908663333433,
+                                   "overall_wall_clock_fps":  13.742339229596514,
+                                   "mean_track_lifespan_frames":  38.41779029985913,
+                                   "median_track_lifespan_frames":  20.0,
+                                   "mean_fragmentation_proxy_per_track":  1.1406721674381164
+                               }
+                           ],
+    "methodological_notes":  [
+                                 "Track IDs are local to each independently processed split.",
+                                 "The sum of split-local IDs is not a globally unique object count.",
+                                 "Track observations are track-box records, not unique objects.",
+                                 "Fragmentation proxy counts observed segments separated by frame gaps.",
+                                 "The fragmentation proxy is not a validated ID-switch metric.",
+                                 "Track lifespan is measured in frame indices, not seconds.",
+                                 "MOTA, IDF1 and HOTA require verified object-level tracking ground truth.",
+                                 "This script analyses saved outputs and does not rerun detection or tracking.",
+                                 "Runtime comparisons are specific to the recorded hardware and execution conditions."
+                             ]
+}

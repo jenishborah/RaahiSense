@@ -1,0 +1,3 @@
+tracker,total_frames_processed,total_track_observations,sum_of_split_local_track_ids,total_wall_clock_seconds,total_wall_clock_minutes,overall_wall_clock_fps,mean_track_lifespan_frames,median_track_lifespan_frames,mean_fragmentation_proxy_per_track
+ByteTrack,13543,161411,5307,666.1824403000355,11.103040671667259,20.329265949880785,34.85961937064255,16.0,0.964951950254381
+BoT-SORT,13543,170024,4969,985.494519800006,16.424908663333433,13.742339229596514,38.41779029985913,20.0,1.1406721674381164

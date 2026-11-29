@@ -1,0 +1,18 @@
+# RaahiSense - IDD Detection Class Configuration
+
+names:
+  0: motorcycle
+  1: rider
+  2: car
+  3: person
+  4: autorickshaw
+  5: truck
+  6: vehicle fallback
+  7: bus
+  8: traffic sign
+  9: animal
+  10: traffic light
+  11: bicycle
+  12: caravan
+  13: train
+  14: trailer
