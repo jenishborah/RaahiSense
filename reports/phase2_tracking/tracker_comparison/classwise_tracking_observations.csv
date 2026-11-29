@@ -1,0 +1,188 @@
+tracker,sequence,split,class_name,track_observations
+ByteTrack,d0,train,animal,85
+ByteTrack,d0,train,autorickshaw,154
+ByteTrack,d0,train,bicycle,414
+ByteTrack,d0,train,bus,376
+ByteTrack,d0,train,car,6729
+ByteTrack,d0,train,motorcycle,7586
+ByteTrack,d0,train,person,4068
+ByteTrack,d0,train,rider,3086
+ByteTrack,d0,train,traffic sign,5
+ByteTrack,d0,train,truck,220
+ByteTrack,d0,train,vehicle fallback,263
+BoT-SORT,d0,train,animal,98
+BoT-SORT,d0,train,autorickshaw,178
+BoT-SORT,d0,train,bicycle,447
+BoT-SORT,d0,train,bus,370
+BoT-SORT,d0,train,car,6932
+BoT-SORT,d0,train,motorcycle,7791
+BoT-SORT,d0,train,person,4247
+BoT-SORT,d0,train,rider,3263
+BoT-SORT,d0,train,traffic sign,13
+BoT-SORT,d0,train,truck,225
+BoT-SORT,d0,train,vehicle fallback,279
+ByteTrack,d0,val,autorickshaw,1142
+ByteTrack,d0,val,bicycle,46
+ByteTrack,d0,val,car,2037
+ByteTrack,d0,val,motorcycle,5253
+ByteTrack,d0,val,person,2663
+ByteTrack,d0,val,rider,3031
+ByteTrack,d0,val,traffic sign,16
+ByteTrack,d0,val,truck,195
+ByteTrack,d0,val,vehicle fallback,52
+BoT-SORT,d0,val,autorickshaw,1189
+BoT-SORT,d0,val,bicycle,49
+BoT-SORT,d0,val,car,2105
+BoT-SORT,d0,val,motorcycle,5569
+BoT-SORT,d0,val,person,2977
+BoT-SORT,d0,val,rider,3187
+BoT-SORT,d0,val,traffic sign,36
+BoT-SORT,d0,val,truck,191
+BoT-SORT,d0,val,vehicle fallback,60
+ByteTrack,d0,test,autorickshaw,571
+ByteTrack,d0,test,bicycle,7
+ByteTrack,d0,test,bus,704
+ByteTrack,d0,test,car,4192
+ByteTrack,d0,test,motorcycle,5735
+ByteTrack,d0,test,person,800
+ByteTrack,d0,test,rider,5381
+ByteTrack,d0,test,traffic sign,77
+ByteTrack,d0,test,truck,745
+ByteTrack,d0,test,vehicle fallback,5
+BoT-SORT,d0,test,autorickshaw,610
+BoT-SORT,d0,test,bicycle,14
+BoT-SORT,d0,test,bus,753
+BoT-SORT,d0,test,car,4568
+BoT-SORT,d0,test,motorcycle,6003
+BoT-SORT,d0,test,person,1213
+BoT-SORT,d0,test,rider,5460
+BoT-SORT,d0,test,traffic sign,86
+BoT-SORT,d0,test,truck,785
+BoT-SORT,d0,test,vehicle fallback,3
+ByteTrack,d1,train,animal,1
+ByteTrack,d1,train,autorickshaw,745
+ByteTrack,d1,train,bicycle,13
+ByteTrack,d1,train,bus,416
+ByteTrack,d1,train,car,6329
+ByteTrack,d1,train,motorcycle,8545
+ByteTrack,d1,train,person,1758
+ByteTrack,d1,train,rider,4339
+ByteTrack,d1,train,traffic sign,3
+ByteTrack,d1,train,truck,216
+ByteTrack,d1,train,vehicle fallback,273
+BoT-SORT,d1,train,animal,15
+BoT-SORT,d1,train,autorickshaw,747
+BoT-SORT,d1,train,bicycle,23
+BoT-SORT,d1,train,bus,417
+BoT-SORT,d1,train,car,6562
+BoT-SORT,d1,train,motorcycle,8683
+BoT-SORT,d1,train,person,1827
+BoT-SORT,d1,train,rider,4398
+BoT-SORT,d1,train,traffic sign,12
+BoT-SORT,d1,train,truck,223
+BoT-SORT,d1,train,vehicle fallback,294
+ByteTrack,d1,val,animal,2
+ByteTrack,d1,val,autorickshaw,1280
+ByteTrack,d1,val,bicycle,6
+ByteTrack,d1,val,bus,16
+ByteTrack,d1,val,car,2067
+ByteTrack,d1,val,motorcycle,6361
+ByteTrack,d1,val,person,1796
+ByteTrack,d1,val,rider,2858
+ByteTrack,d1,val,truck,296
+ByteTrack,d1,val,vehicle fallback,133
+BoT-SORT,d1,val,animal,2
+BoT-SORT,d1,val,autorickshaw,1301
+BoT-SORT,d1,val,bicycle,6
+BoT-SORT,d1,val,bus,19
+BoT-SORT,d1,val,car,2131
+BoT-SORT,d1,val,motorcycle,6773
+BoT-SORT,d1,val,person,2086
+BoT-SORT,d1,val,rider,3149
+BoT-SORT,d1,val,traffic sign,15
+BoT-SORT,d1,val,truck,298
+BoT-SORT,d1,val,vehicle fallback,147
+ByteTrack,d1,test,autorickshaw,1645
+ByteTrack,d1,test,bicycle,2
+ByteTrack,d1,test,bus,611
+ByteTrack,d1,test,car,5680
+ByteTrack,d1,test,motorcycle,3280
+ByteTrack,d1,test,person,1204
+ByteTrack,d1,test,rider,2898
+ByteTrack,d1,test,traffic sign,104
+ByteTrack,d1,test,truck,268
+ByteTrack,d1,test,vehicle fallback,152
+BoT-SORT,d1,test,autorickshaw,1707
+BoT-SORT,d1,test,bicycle,4
+BoT-SORT,d1,test,bus,635
+BoT-SORT,d1,test,car,6124
+BoT-SORT,d1,test,motorcycle,3579
+BoT-SORT,d1,test,person,1477
+BoT-SORT,d1,test,rider,3027
+BoT-SORT,d1,test,traffic sign,108
+BoT-SORT,d1,test,truck,303
+BoT-SORT,d1,test,vehicle fallback,159
+ByteTrack,d2,train,animal,65
+ByteTrack,d2,train,autorickshaw,169
+ByteTrack,d2,train,bicycle,166
+ByteTrack,d2,train,bus,364
+ByteTrack,d2,train,car,7116
+ByteTrack,d2,train,motorcycle,6389
+ByteTrack,d2,train,person,1784
+ByteTrack,d2,train,rider,1269
+ByteTrack,d2,train,traffic sign,3
+ByteTrack,d2,train,truck,153
+ByteTrack,d2,train,vehicle fallback,309
+BoT-SORT,d2,train,animal,66
+BoT-SORT,d2,train,autorickshaw,174
+BoT-SORT,d2,train,bicycle,174
+BoT-SORT,d2,train,bus,351
+BoT-SORT,d2,train,car,7321
+BoT-SORT,d2,train,motorcycle,6539
+BoT-SORT,d2,train,person,1921
+BoT-SORT,d2,train,rider,1296
+BoT-SORT,d2,train,traffic sign,24
+BoT-SORT,d2,train,truck,163
+BoT-SORT,d2,train,vehicle fallback,341
+ByteTrack,d2,val,animal,14
+ByteTrack,d2,val,autorickshaw,540
+ByteTrack,d2,val,bicycle,6
+ByteTrack,d2,val,bus,246
+ByteTrack,d2,val,car,3689
+ByteTrack,d2,val,motorcycle,6003
+ByteTrack,d2,val,person,2889
+ByteTrack,d2,val,rider,2514
+ByteTrack,d2,val,traffic sign,17
+ByteTrack,d2,val,truck,274
+ByteTrack,d2,val,vehicle fallback,105
+BoT-SORT,d2,val,animal,14
+BoT-SORT,d2,val,autorickshaw,584
+BoT-SORT,d2,val,bicycle,17
+BoT-SORT,d2,val,bus,260
+BoT-SORT,d2,val,car,3780
+BoT-SORT,d2,val,motorcycle,6360
+BoT-SORT,d2,val,person,3360
+BoT-SORT,d2,val,rider,2617
+BoT-SORT,d2,val,traffic sign,71
+BoT-SORT,d2,val,truck,276
+BoT-SORT,d2,val,vehicle fallback,109
+ByteTrack,d2,test,animal,24
+ByteTrack,d2,test,autorickshaw,1691
+ByteTrack,d2,test,bus,375
+ByteTrack,d2,test,car,4047
+ByteTrack,d2,test,motorcycle,5578
+ByteTrack,d2,test,person,697
+ByteTrack,d2,test,rider,4986
+ByteTrack,d2,test,traffic sign,148
+ByteTrack,d2,test,truck,718
+ByteTrack,d2,test,vehicle fallback,128
+BoT-SORT,d2,test,animal,25
+BoT-SORT,d2,test,autorickshaw,1754
+BoT-SORT,d2,test,bus,414
+BoT-SORT,d2,test,car,4316
+BoT-SORT,d2,test,motorcycle,5807
+BoT-SORT,d2,test,person,826
+BoT-SORT,d2,test,rider,5050
+BoT-SORT,d2,test,traffic sign,151
+BoT-SORT,d2,test,truck,770
+BoT-SORT,d2,test,vehicle fallback,141

@@ -113,3 +113,6 @@ MANIFEST
 
 .RData
 .Rhistory
+
+# Exclude large individual Phase 2 comparison images
+/results/phase2_tracking/visualizations/four_panel/
